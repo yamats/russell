@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Paradise Dynasty Restaurant - Drinks</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="header-container">
+        <img src="Paradise Dynasty.jpg.png" class="logo" alt="Paradise Dynasty Logo">
+        <h1></h1>
+    </div>
+
+    <nav>
+        <a href="maincourse.html">Main Course</a>
+        <a href="drinks.html">Drinks</a>
+        <a href="dessert.html">Dessert</a>
+    </nav>
+</header>
+
+<div class="container">
+    <div class="menu-grid">
+
+    <div class="menu-item">
+        <img src="ice tea.jpg" alt="Iced Tea">
+        <div>
+            <h3>Iced Tea - ₱95</h3>
+            <label>Quantity:</label><br>
+            <input type="number" class="qty" min="0" value="0">
+            <input type="hidden" class="price" value="95">
+        </div>
+    </div>
+
+    <div class="menu-item">
+    <img src="mango shake.jpg" alt="Mango Shake">
+    <div>
+        <h3>Mango Shake - ₱120</h3>
+        <label>Quantity:</label><br>
+        <input type="number" class="qty" min="0" value="0">
+        <input type="hidden" class="price" value="120">
+    </div>
+</div>
+
+<div class="menu-item">
+    <img src="lemonade.avif" alt="Lemonade">
+    <div>
+        <h3>Fresh Lemonade - ₱100</h3>
+        <label>Quantity:</label><br>
+        <input type="number" class="qty" min="0" value="0">
+        <input type="hidden" class="price" value="100">
+    </div>
+</div>
+
+<div class="menu-item">
+    <img src="hot chocolate.jpg" alt="Hot Chocolate">
+    <div>
+        <h3>Hot Chocolate - ₱115</h3>
+        <label>Quantity:</label><br>
+        <input type="number" class="qty" min="0" value="0">
+        <input type="hidden" class="price" value="115">
+    </div>
+</div>
+
+
+    <div class="menu-item">
+        <img src="soda.jpg.jpg" alt="Soda">
+        <div>
+            <h3>Soft Drinks - ₱85</h3>
+            <label>Quantity:</label><br>
+            <input type="number" class="qty" min="0" value="0">
+            <input type="hidden" class="price" value="85">
+        </div>
+    </div>
+
+    <div class="menu-item">
+        <img src="coffee.jpg.jpeg" alt="Coffee">
+        <div>
+            <h3>Brewed Coffee - ₱110</h3>
+            <label>Quantity:</label><br>
+            <input type="number" class="qty" min="0" value="0">
+            <input type="hidden" class="price" value="110">
+        </div>
+    </div>
+
+    </div>
+
+    <div class="age-section">
+        <h3>Senior Citizen Discount</h3>
+        <label>Enter Age:</label><br>
+        <input type="number" id="age" min="1">
+    </div>
+
+    <br>
+    <button onclick="computeTotal()">Compute Total</button>
+
+    <div class="result">
+        <p>Total: <span id="originalTotal">₱0.00</span></p>
+        <p>Discount: <span id="discount">₱0.00</span></p>
+        <p><strong>Final Payment: <span id="finalTotal">₱0.00</span></strong></p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

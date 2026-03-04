@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Paradise Dynasty Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+
+    <nav class="top-nav">
+        <div class="logo-area">
+            <img src="Paradise Dynasty.jpg.png" class="logo">
+            <h2></h2>
+        </div>
+
+        <div class="nav-links">
+            <a href="maincourse.html">Main Course</a>
+            <a href="drinks.html">Drinks</a>
+            <a href="dessert.html">Dessert</a>
+        </div>
+    </nav>
+
+    <div class="hero-content">
+
+        <div class="hero-text">
+            <h1>Enjoy Our<br>Delicious Meal</h1>
+
+            <p>
+                Experience freshly prepared dishes made with passion.
+                Order your favorite meals and enjoy restaurant-quality
+                food anytime.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="maincourse.html" class="btn-primary">Order Now</a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="banner.webp" alt="Food Banner">
+        </div>
+
+    </div>
+
+</header>
+
+
+<div class="container">
+    <div class="menu-grid">
+
+
+    <div class="menu-item">
+        <img src="chicken.jpg.jpg" alt="Fried Chicken">
+        <div>
+            <h3>Fried Chicken - ₱320</h3>
+            <label>Quantity:</label><br>
+            <input type="number" class="qty" min="0">
+            <input type="hidden" class="price" value="320">
+        </div>
+    </div>
+
+    <div class="menu-item">
+    <img src="beef steak.webp" alt="Beef Steak">
+    <div>
+        <h3>Beef Steak - ₱380</h3>
+        <label>Quantity:</label><br>
+        <input type="number" class="qty" min="0">
+        <input type="hidden" class="price" value="380">
+    </div>
+</div>
+
+<div class="menu-item">
+    <img src="butter shrimp.jpg" alt="Butter Shrimp">
+    <div>
+        <h3>Butter Shrimp - ₱420</h3>
+        <label>Quantity:</label><br>
+        <input type="number" class="qty" min="0">
+        <input type="hidden" class="price" value="420">
+    </div>
+</div>
+
+<div class="menu-item">
+    <img src="sweet and sour fish.webp" alt="Sweet and Sour Fish">
+    <div>
+        <h3>Sweet & Sour Fish - ₱350</h3>
+        <label>Quantity:</label><br>
+        <input type="number" class="qty" min="0">
+        <input type="hidden" class="price" value="350">
+    </div>
+</div>
+
+
+    <div class="menu-item">
+        <img src="pork belly.jpg.jpg" alt="Pork Belly">
+        <div>
+            <h3>Pork Belly - ₱450</h3>
+            <label>Quantity:</label><br>
+            <input type="number" class="qty" min="0">
+            <input type="hidden" class="price" value="450">
+        </div>
+    </div>
+
+    <div class="menu-item">
+        <img src="sisig.jpg.avif" alt="Sisig">
+        <div>
+            <h3>Sizzling Sisig - ₱280</h3>
+            <label>Quantity:</label><br>
+            <input type="number" class="qty" min="0">
+            <input type="hidden" class="price" value="280">
+        </div>
+    </div>
+
+    </div> 
+
+    <div class="age-section">
+        <h3>Senior Citizen Discount</h3>
+        <label>Enter Age:</label><br>
+        <input type="number" id="age" min="1">
+    </div>
+
+    <br>
+    <button onclick="computeTotal()">Compute Total</button>
+
+    <div class="result">
+        <p>Total: <span id="originalTotal">₱0.00</span></p>
+        <p>Discount: <span id="discount">₱0.00</span></p>
+        <p><strong>Final Payment: <span id="finalTotal">₱0.00</span></strong></p>
+    </div>
+
+    
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

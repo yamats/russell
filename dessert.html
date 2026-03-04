@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Paradise Dynasty Restaurant - Dessert</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="header-container">
+        <img src="Paradise Dynasty.jpg.png" class="logo" alt="Paradise Dynasty Logo">
+        <h1></h1>
+    </div>
+
+    <nav>
+        <a href="maincourse.html">Main Course</a>
+        <a href="drinks.html">Drinks</a>
+        <a href="dessert.html">Dessert</a>
+    </nav>
+</header>
+
+<div class="container">
+    <div class="menu-grid">
+
+    <div class="menu-item">
+        <img src="halo halo.jpg.jpg" alt="Halo Halo">
+        <div>
+            <h3>Halo-Halo - ₱145</h3>
+            <label>Quantity:</label><br>
+            <input type="number" class="qty" min="0" value="0">
+            <input type="hidden" class="price" value="145">
+        </div>
+    </div>
+
+    <div class="menu-item">
+        <img src="leche flan.jpg.jpg" alt="Leche Flan">
+        <div>
+            <h3>Leche Flan - ₱120</h3>
+            <label>Quantity:</label><br>
+            <input type="number" class="qty" min="0" value="0">
+            <input type="hidden" class="price" value="120">
+        </div>
+    </div>
+
+    <div class="menu-item">
+        <img src="ube cake.jpg.jpg" alt="Ube Cake">
+        <div>
+            <h3>Ube Cake - ₱160</h3>
+            <label>Quantity:</label><br>
+            <input type="number" class="qty" min="0" value="0">
+            <input type="hidden" class="price" value="160">
+        </div>
+    </div>
+
+    </div>
+
+    <div class="age-section">
+        <h3>Senior Citizen Discount</h3>
+        <label>Enter Age:</label><br>
+        <input type="number" id="age" min="1">
+    </div>
+
+    <br>
+    <button onclick="computeTotal()">Compute Total</button>
+
+    <div class="result">
+        <p>Total: <span id="originalTotal">₱0.00</span></p>
+        <p>Discount: <span id="discount">₱0.00</span></p>
+        <p><strong>Final Payment: <span id="finalTotal">₱0.00</span></strong></p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
